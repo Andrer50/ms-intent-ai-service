@@ -1,0 +1,41 @@
+version: "3.9"
+
+services:
+  ms-intent-ai-service:
+    container_name: ms-intent-ai-service-container
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ms-intent-ai-service:1.0
+
+    mem_limit: "256m"
+    mem_reservation: "128m"
+    cpus: "0.35"
+
+    env_file:
+      - .env
+
+    environment:
+      PORT: ${PORT:-8086}
+      HOST: ${HOST:-0.0.0.0}
+      MODEL_PATH: ${MODEL_PATH:-models_saved/intent_pipeline.joblib}
+      DATASET_PATH: ${DATASET_PATH:-app/ml/data/dataset_base.csv}
+
+    ports:
+      - "${PORT:-8086}:8086"
+
+    networks:
+      - ms-net
+
+    restart: unless-stopped
+
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8086/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+networks:
+  ms-net:
+    external: true
