@@ -12,9 +12,6 @@ services:
     mem_reservation: "128m"
     cpus: "0.35"
 
-    env_file:
-      - .env
-
     environment:
       PORT: ${PORT:-8086}
       HOST: ${HOST:-0.0.0.0}
@@ -30,7 +27,7 @@ services:
     restart: unless-stopped
 
     healthcheck:
-      test: ["CMD-SHELL", "curl -f http://localhost:8086/health || exit 1"]
+      test: [ "CMD-SHELL", "curl -f http://localhost:8086/health || exit 1" ]
       interval: 15s
       timeout: 5s
       retries: 3
