@@ -35,5 +35,5 @@ venv\Scripts\activate
 pip install -r requirements.txt
 
 # Iniciar servicio
-uvicorn app.main:app --host 0.0.0.0 --port 8086 --reload
+python -m uvicorn app.main:app --host 0.0.0.0 --port 8086 --reload
 ```
