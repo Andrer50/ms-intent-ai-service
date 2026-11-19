@@ -25,9 +25,9 @@ def print_interpretacion(metrics):
         print(f"     -> 2 confundidas con intención de compra (falsos positivos de compra).")
         print(f"   • Fila 2 [0, 28, 0] (Compras reales: 28):")
         print(f"     -> ¡28 acertadas de 28! Cero compras perdidas (Recall = 100%).")
-        print(f"   • Fila 3 [5, 0, 8]  (Spam real: 13):")
-        print(f"     -> 8 acertadas como spam y 5 confundidas con consultas (saludos de texto).")
-        print(f"   • Total aciertos en la diagonal principal: 20 + 28 + 8 = 56 de 63 ({metrics.get('accuracy', 0)*100:.2f}%).")
+        print(f"   • Fila 3 [1, 0, 12] (Spam real: 13):")
+        print(f"     -> 12 acertadas como spam y solo 1 confundida con consulta ('La vendedora es super amable').")
+        print(f"   • Total aciertos en la diagonal principal: 20 + 28 + 12 = 60 de 63 ({metrics.get('accuracy', 0)*100:.2f}%).")
     
     print("\n2. REPORTE DE CLASIFICACIÓN (POR CLASE):")
     # intencion_compra
@@ -41,21 +41,22 @@ def print_interpretacion(metrics):
     cons = report.get('consulta', {})
     print(f"   • CONSULTA (Support = {cons.get('support', 22):.0f} comentarios):")
     print(f"     - Recall:    {cons.get('recall', 0.909)*100:.1f}%  -> 9 de cada 10 dudas o preguntas de stock fueron detectadas.")
-    print(f"     - Precision: {cons.get('precision', 0.8)*100:.1f}%  -> 80% de acierto al clasificar preguntas.")
-    print(f"     - F1-Score:  {cons.get('f1-score', 0.851)*100:.1f}%")
+    print(f"     - Precision: {cons.get('precision', 0.952)*100:.1f}%  -> 95.2% de acierto al clasificar preguntas.")
+    print(f"     - F1-Score:  {cons.get('f1-score', 0.930)*100:.1f}%")
     
     # spam
     sp = report.get('spam', {})
     print(f"   • SPAM (Support = {sp.get('support', 13):.0f} comentarios):")
     print(f"     - Precision: {sp.get('precision', 1.0)*100:.1f}% -> Cero falsos positivos; nunca descarta una venta como spam.")
-    print(f"     - Recall:    {sp.get('recall', 0.615)*100:.1f}% -> Filtró el 61.5% del spam; los saludos se muestran en consultas.")
-    print(f"     - F1-Score:  {sp.get('f1-score', 0.762)*100:.1f}%")
+    print(f"     - Recall:    {sp.get('recall', 0.923)*100:.1f}% -> Filtró el 92.3% del spam.")
+    print(f"     - F1-Score:  {sp.get('f1-score', 0.960)*100:.1f}%")
     
     print("\n3. IMPACTO EN EL NEGOCIO (BASIC 21):")
     print("   • Al tener Recall de 100% en compras, no se omiten pedidos en vivo.")
-    print("   • Los 5 errores en spam son 'fallos seguros': un saludo que pasa al chat")
-    print("     no perjudica la venta ni la atención de la tienda.")
-    print("   • Exactitud global de 88.89% cumple con la meta sin riesgo de overfitting.")
+    print("   • El único error en spam ('La vendedora es super amable') pasa como consulta,")
+    print("     lo cual es un 'fallo seguro' que no perjudica las ventas de Basic 21.")
+    print("   • Exactitud global de 95.24% y F1-Score Macro de 95.19% confirman")
+    print("     la solidez del modelo campeón optimizado mediante GridSearchCV.")
     print("="*70 + "\n")
 
 

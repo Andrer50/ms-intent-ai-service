@@ -8,7 +8,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.dummy import DummyClassifier
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.pipeline import Pipeline
-from sklearn.model_selection import train_test_split, StratifiedKFold, cross_val_score
+from sklearn.model_selection import train_test_split, StratifiedKFold, GridSearchCV, cross_val_score
 from sklearn.metrics import accuracy_score, recall_score, precision_score, f1_score, classification_report, confusion_matrix
 
 from app.ml.preprocessor import preprocessor
@@ -80,28 +80,33 @@ class ModelTrainer:
         }
 
         # -------------------------------------------------------------------------
-        # 2. MODELO PRINCIPAL (TF-IDF + LogisticRegression)
+        # 2. MODELO PRINCIPAL (TF-IDF + LogisticRegression con GridSearchCV)
         # -------------------------------------------------------------------------
-        champion_pipeline = Pipeline([
+        base_lr_pipeline = Pipeline([
             ('tfidf', TfidfVectorizer(
-                ngram_range=(1, 2),
-                sublinear_tf=True,
-                max_features=5000
+                sublinear_tf=True
             )),
             ('clf', LogisticRegression(
                 class_weight='balanced',
                 max_iter=1000,
-                C=1.5,
                 random_state=42
             ))
         ])
 
-        # Validación cruzada 5-fold sobre train para control de sobreajuste
-        cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
-        cv_scores = cross_val_score(champion_pipeline, X_train, y_train, cv=cv, scoring="accuracy")
-        train_cv_mean = round(float(cv_scores.mean()), 4)
+        param_grid_lr = {
+            'tfidf__ngram_range': [(1, 1), (1, 2)],
+            'tfidf__max_features': [2000, 4000],
+            'clf__C': [0.5, 1.0, 2.0]
+        }
 
-        champion_pipeline.fit(X_train, y_train)
+        # Búsqueda de hiperparámetros con 5-Fold Stratified CV optimizando recall_macro
+        cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+        grid_lr = GridSearchCV(base_lr_pipeline, param_grid_lr, cv=cv, scoring='recall_macro', n_jobs=-1)
+        grid_lr.fit(X_train, y_train)
+
+        champion_pipeline = grid_lr.best_estimator_
+        train_cv_mean = round(float(grid_lr.best_score_), 4)
+
         y_pred_champ = champion_pipeline.predict(X_test)
         
         champ_acc = round(float(accuracy_score(y_test, y_pred_champ)), 4)
