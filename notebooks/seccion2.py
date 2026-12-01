@@ -1,5 +1,6 @@
 # APF3 Grupo 2 - Seccion 2: Correccion del modelo base (2a) y mejora/reentrenamiento (2b)
 import re, os, json, time, unicodedata, joblib, warnings
+from pathlib import Path
 import numpy as np, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 warnings.filterwarnings('ignore')
 from sklearn.linear_model import LogisticRegression
@@ -10,7 +11,12 @@ from sklearn.pipeline import Pipeline, FeatureUnion
 from sklearn.model_selection import train_test_split, StratifiedKFold, RepeatedStratifiedKFold, GridSearchCV, cross_validate
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, confusion_matrix, make_scorer, classification_report
 RS=42; np.random.seed(RS); CL=['consulta','intencion_compra','spam']
-df=pd.read_csv('dataset_comentarios_basic21.csv')
+BASE_DIR=Path(__file__).resolve().parent
+REPO_DIR=BASE_DIR.parent
+DATA_CANDIDATES=[REPO_DIR/'app'/'ml'/'data'/'dataset_comentarios_basic21.csv', BASE_DIR/'dataset_comentarios_basic21.csv', Path('dataset_comentarios_basic21.csv')]
+DATA_PATH=next((p for p in DATA_CANDIDATES if p.exists()), DATA_CANDIDATES[0])
+OUT_DIR=BASE_DIR/'salidas'
+df=pd.read_csv(DATA_PATH)
 # ---------- Preprocesamiento base (APF3 original) ----------
 PHONE=re.compile(r'(\+?51)?\s*9\d{2}[\s.-]?\d{3}[\s.-]?\d{3}'); EMAIL=re.compile(r'[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+'); REP=re.compile(r'(.)\1{2,}',re.I)
 def clean_comment(t):
@@ -80,10 +86,10 @@ names=gv.best_estimator_.named_steps['feats'].get_feature_names_out(); coef=gv.b
 out['top_v2']={c:[names[j].split('__')[1] for j in np.argsort(coef[i])[::-1][:8]] for i,c in enumerate(gv.best_estimator_.classes_)}
 out['nfeat_v2']=len(names)
 # ---------- Exportar ----------
-os.makedirs('salidas',exist_ok=True)
-df.drop(columns=['intencion']).rename(columns={'intencion_v2':'intencion'})[pd.read_csv('dataset_comentarios_basic21.csv').columns].to_csv('salidas/dataset_comentarios_basic21_v2.csv',index=False)
-joblib.dump(gv.best_estimator_,'salidas/intent_pipeline_v2.joblib')
-json.dump(out,open('salidas/resultados.json','w'),ensure_ascii=False,indent=1,default=str)
+os.makedirs(OUT_DIR,exist_ok=True)
+df.drop(columns=['intencion']).rename(columns={'intencion_v2':'intencion'})[pd.read_csv(DATA_PATH).columns].to_csv(OUT_DIR/'dataset_comentarios_basic21_v2.csv',index=False)
+joblib.dump(gv.best_estimator_,OUT_DIR/'intent_pipeline_v2.joblib')
+json.dump(out,open(OUT_DIR/'resultados.json','w',encoding='utf-8'),ensure_ascii=False,indent=1,default=str)
 # ---------- Figuras ----------
 fig,ax=plt.subplots(1,2,figsize=(10,4))
 for a,cm,t in [(ax[0],out['cm_base'],'Modelo base (APF3)'),(ax[1],out['cm_v2'],'Modelo v2 (corregido)')]:
@@ -91,11 +97,11 @@ for a,cm,t in [(ax[0],out['cm_base'],'Modelo base (APF3)'),(ax[1],out['cm_v2'],'
     for i in range(3):
         for j in range(3): a.text(j,i,cm[i][j],ha='center',va='center',color='white' if cm[i][j]>15 else 'black',fontsize=13)
     a.set_title(t); a.set_xlabel('Predicción'); a.set_ylabel('Real')
-plt.tight_layout(); plt.savefig('salidas/fig_matrices.png',dpi=160)
+plt.tight_layout(); plt.savefig(OUT_DIR/'fig_matrices.png',dpi=160)
 fig,ax=plt.subplots(figsize=(8,4)); ks=['acc','f1m','rc','rspam']; lab=['Accuracy','F1 macro','Recall compra','Recall spam']; x=np.arange(4)
 for k,(n,c) in enumerate([('base','#9ca3af'),('v2','#2563eb')]):
     m=[out['rcv'][n][q][0] for q in ks]; s=[out['rcv'][n][q][1] for q in ks]
     ax.bar(x+(k-.5)*.38,m,.38,yerr=s,capsize=4,color=c,label='Base (APF3)' if n=='base' else 'v2 (corregido)')
 ax.set_xticks(x); ax.set_xticklabels(lab); ax.set_ylim(.6,1.05); ax.axhline(.85,ls='--',color='#dc2626',lw=1); ax.text(3.45,.855,'meta 0.85',color='#dc2626',fontsize=8,ha='right')
-ax.set_title('Validación cruzada repetida 5×10 (media ± desv. estándar)'); ax.legend(loc='lower left'); plt.tight_layout(); plt.savefig('salidas/fig_cv_repetida.png',dpi=160)
+ax.set_title('Validación cruzada repetida 5×10 (media ± desv. estándar)'); ax.legend(loc='lower left'); plt.tight_layout(); plt.savefig(OUT_DIR/'fig_cv_repetida.png',dpi=160)
 print(json.dumps({k:out[k] for k in ['params_base','params_v2','cv_v2_f1m','cv_train','test','wilson_base','wilson_v2','rcv','stress','lat_ms_base','lat_ms_v2','top_v2','nfeat_v2','vacios_base','n_emoji','errores_base','errores_v2']},ensure_ascii=False,indent=0,default=str))
