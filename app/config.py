@@ -15,12 +15,15 @@ class Settings(BaseSettings):
     )
 
     SERVICE_NAME: str = "ms-intent-ai-service"
-    VERSION: str = "1.0.0"
+    VERSION: str = "2.0.0"
+    MODEL_VERSION: str = "intent-v2.0.0"
     PORT: int = 8086
     HOST: str = "0.0.0.0"
 
-    MODEL_PATH: str = "models_saved/intent_pipeline.joblib"
-    DATASET_PATH: str = "app/ml/data/dataset_base.csv"
+    MODEL_PATH: str = "models_saved/intent_pipeline_v2.joblib"
+    DATASET_PATH: str = "app/ml/data/dataset_comentarios_basic21_v2.csv"
+    CONFIDENCE_THRESHOLD: float = 0.55
+    PREDICTIONS_LOG_PATH: str = "logs/predictions.jsonl"
 
     CORS_ORIGINS: Union[List[str], str] = ["*"]
 

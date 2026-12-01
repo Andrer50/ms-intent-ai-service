@@ -48,6 +48,9 @@ def health_check():
         "status": "UP",
         "service": settings.SERVICE_NAME,
         "version": settings.VERSION,
+        "modelVersion": settings.MODEL_VERSION,
+        "modelSha256": model_manager.model_sha256,
+        "confidenceThreshold": settings.CONFIDENCE_THRESHOLD,
         "modelLoaded": model_manager.pipeline is not None
     }
 
