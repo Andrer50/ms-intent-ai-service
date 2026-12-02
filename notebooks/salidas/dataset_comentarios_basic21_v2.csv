@@ -1,0 +1,251 @@
+id_comentario,id_transmision,id_usuario_hash,texto,seg_desde_inicio,origen,genero_pedido,intencion
+COM0001,LIVE001,USR_9F82A,precio del top monica en talla M?,142,simulado,1,consulta
+COM0002,LIVE001,USR_3B41C,separame 2 en negro talla S,185,simulado,1,intencion_compra
+COM0003,LIVE001,USR_82D9E,hola buenas noches,210,simulado,0,spam
+COM0004,LIVE001,USR_1C74B,lo quiero en color azul,260,simulado,1,intencion_compra
+COM0005,LIVE001,USR_5E23F,tienen envio a san juan de lurigancho?,315,simulado,0,consulta
+COM0006,LIVE001,USR_7F91A,cuanto cuesta el envio a provincia?,390,simulado,0,consulta
+COM0007,LIVE001,USR_4C12D,me llevo el vestido blanco,450,simulado,1,intencion_compra
+COM0008,LIVE001,USR_6B83E,yo la quiero en talla M por favor,520,simulado,1,intencion_compra
+COM0009,LIVE001,USR_9A52C,❤️❤️❤️,580,simulado,0,spam
+COM0010,LIVE001,USR_2D34F,separame uno en talla L,640,simulado,1,intencion_compra
+COM0011,LIVE001,USR_8C71B,hay stock en color beige?,710,simulado,0,consulta
+COM0012,LIVE001,USR_3F45E,que tela es la blusa?,780,simulado,0,consulta
+COM0013,LIVE001,USR_1E92A,compro 2 blusas negras,845,simulado,1,intencion_compra
+COM0014,LIVE001,USR_5A63D,pido la falda floreada,915,simulado,1,intencion_compra
+COM0015,LIVE001,USR_7B84C,holaaaa amiga,980,simulado,0,spam
+COM0016,LIVE001,USR_4D15F,hacen envios a cusco?,1050,simulado,0,consulta
+COM0017,LIVE001,USR_6C26A,separame la chaqueta jean,1120,simulado,1,intencion_compra
+COM0018,LIVE001,USR_9E37B,a cuanto lo dejas el pantalon?,1190,simulado,0,consulta
+COM0019,LIVE001,USR_2F48D,que medios de pago aceptan?,1260,simulado,0,consulta
+COM0020,LIVE001,USR_8A59E,se puede pagar con yape?,1320,simulado,1,consulta
+COM0021,LIVE001,USR_3C61F,separamelo ahora mismo,1395,simulado,1,intencion_compra
+COM0022,LIVE001,USR_1B72A,yo quiero el conjunto deportivo,1470,simulado,1,intencion_compra
+COM0023,LIVE001,USR_5D83C,🔥🔥🔥 me encanta,1540,simulado,0,spam
+COM0024,LIVE001,USR_7E94D,buenas noches chicas,1610,simulado,0,spam
+COM0025,LIVE001,USR_4A15E,la tela sede o no sede?,1680,simulado,0,consulta
+COM0026,LIVE001,USR_6F26B,hasta que hora atienden en la tienda?,1750,simulado,0,consulta
+COM0027,LIVE001,USR_9C37A,dame el polo oversize en blanco,1820,simulado,1,intencion_compra
+COM0028,LIVE001,USR_2E48C,anotame uno en talla S,1890,simulado,1,intencion_compra
+COM0029,LIVE001,USR_8F59D,guárdame la chompa verde,1960,simulado,1,intencion_compra
+COM0030,LIVE001,USR_3A61E,tienen tienda fisica en gamarra?,2030,simulado,0,consulta
+COM0031,LIVE001,USR_1D72B,cuanto demora en llegar a trujillo?,2100,simulado,0,consulta
+COM0032,LIVE001,USR_5C83F,👏👏👏👏,2170,simulado,0,spam
+COM0033,LIVE001,USR_7B94A,saludos desde arequipa,2240,simulado,0,spam
+COM0034,LIVE001,USR_4E15C,saludos a la vendedora,2310,simulado,0,spam
+COM0035,LIVE001,USR_6A26D,separame el pantalon cargo negro,2380,simulado,1,intencion_compra
+COM0036,LIVE001,USR_8D37E,lo compro ahora por whatsapp,2450,simulado,1,intencion_compra
+COM0037,LIVE001,USR_2C48F,quiero 3 unidades surtidas,2520,simulado,1,intencion_compra
+COM0038,LIVE001,USR_9B59A,tienen descuento por mayor?,2590,simulado,0,consulta
+COM0039,LIVE001,USR_3E61C,el precio incluye igv?,2660,simulado,0,consulta
+COM0040,LIVE001,USR_1F72D,venden por mayor?,2730,simulado,0,consulta
+COM0041,LIVE001,USR_5C83E,separame uno me encanta,2800,simulado,1,intencion_compra
+COM0042,LIVE001,USR_7A94F,lo quiero para regalo,2870,simulado,1,intencion_compra
+COM0043,LIVE001,USR_4D15A,tienes en color palo rosa?,2940,simulado,0,consulta
+COM0044,LIVE001,USR_6E26C,que medidas tiene la talla standar?,3010,simulado,0,consulta
+COM0045,LIVE001,USR_8B37D,dame 2 tops monica en negro y rojo,3080,simulado,1,intencion_compra
+COM0046,LIVE001,USR_2A48E,separame ese vestido,3150,simulado,1,intencion_compra
+COM0047,LIVE001,USR_9F59F,jajajaja que gracioso,3220,simulado,0,spam
+COM0048,LIVE001,USR_3D61A,✨✨✨,3290,simulado,0,spam
+COM0049,LIVE001,USR_1C72B,buenas prendas,3360,simulado,0,spam
+COM0050,LIVE001,USR_5E83D,tienes catalogo en pdf?,3430,simulado,0,consulta
+COM0051,LIVE001,USR_7F94E,hacen cambios si no me queda?,3500,simulado,0,consulta
+COM0052,LIVE001,USR_4B15F,me apunto con el palazzo plomo,3570,simulado,1,intencion_compra
+COM0053,LIVE001,USR_6D26A,lo quiero en talla M ya mismo,3640,simulado,1,intencion_compra
+COM0054,LIVE001,USR_8E37B,tienen en talla XL?,3710,simulado,0,consulta
+COM0055,LIVE001,USR_2F48C,se puede recoger en gamarra hoy?,3780,simulado,0,consulta
+COM0056,LIVE001,USR_9A59D,me llevo la falda satinada,3850,simulado,1,intencion_compra
+COM0057,LIVE001,USR_3B61E,yo quiero 1 en negra y 1 en blanca,3920,simulado,1,intencion_compra
+COM0058,LIVE001,USR_1C72F,hola saludos desde chiclayo,3990,simulado,0,spam
+COM0059,LIVE001,USR_5D83A,que linda modelo,4060,simulado,0,spam
+COM0060,LIVE001,USR_7E94B,tienen plin para transferir?,4130,simulado,1,consulta
+COM0061,LIVE001,USR_4F15C,separame la casaca de cuero sintetico,4200,simulado,1,intencion_compra
+COM0062,LIVE001,USR_6A26D,guárdame el polo gris en S,4270,simulado,1,intencion_compra
+COM0063,LIVE001,USR_8C37E,que colores quedan del blazer?,4340,simulado,0,consulta
+COM0064,LIVE001,USR_2D48F,el vestido negro es pegado o suelto?,4410,simulado,0,consulta
+COM0065,LIVE001,USR_9E59A,lo compro ya pasenme el link,4480,simulado,1,intencion_compra
+COM0066,LIVE001,USR_3F61B,apuntame el enterizo verde militar,4550,simulado,1,intencion_compra
+COM0067,LIVE001,USR_1A72C,🥰🥰 bellas prendas,4620,simulado,0,spam
+COM0068,LIVE001,USR_5B83D,cuanto mide de busto la blusa?,4690,simulado,0,consulta
+COM0069,LIVE001,USR_7C94E,hacen envios por shaloom?,4760,simulado,0,consulta
+COM0070,LIVE001,USR_4D15F,me quedo con los 2 pantalones,4830,simulado,1,intencion_compra
+COM0071,LIVE001,USR_6E26A,separame el body rojo por favor,4900,simulado,1,intencion_compra
+COM0072,LIVE001,USR_8F37B,buenas vibras para el emprendimiento,4970,simulado,0,spam
+COM0073,LIVE001,USR_2A48C,venden la correa por separado?,5040,simulado,0,consulta
+COM0074,LIVE001,USR_9B59D,tienen stock del jean flare?,5110,simulado,0,consulta
+COM0075,LIVE001,USR_3C61E,anotame con 1 casaca en M,5180,simulado,1,intencion_compra
+COM0076,LIVE001,USR_1D72F,yo la quiero en fucsia,5250,simulado,1,intencion_compra
+COM0077,LIVE001,USR_5E83A,quien mas esta viendo el live?,5320,simulado,0,spam
+COM0078,LIVE001,USR_7F94B,cuanto cuesta el delivery a san miguel?,5390,simulado,0,consulta
+COM0079,LIVE001,USR_4A15C,separame la blusa blanca talla L,5460,simulado,1,intencion_compra
+COM0080,LIVE001,USR_6B26D,tienes en negro?,5530,simulado,0,consulta
+COM0081,LIVE001,USR_8C37E,tienes en talla XL?,5600,simulado,0,consulta
+COM0082,LIVE001,USR_2D48F,anotame el top beige,5670,simulado,1,intencion_compra
+COM0083,LIVE001,USR_9E59A,separame el short jean,5740,simulado,1,intencion_compra
+COM0084,LIVE001,USR_3F61B,quiero el vestido rojo en M,5810,simulado,1,intencion_compra
+COM0085,LIVE001,USR_1A72C,me enamore de esa blusa separamela,5880,simulado,1,intencion_compra
+COM0086,LIVE001,USR_5B83D,😍 bellisimo,5950,simulado,0,spam
+COM0087,LIVE001,USR_7C94E,que lindo,6020,simulado,0,spam
+COM0088,LIVE001,USR_4D15F,hola guapa,6090,simulado,0,spam
+COM0089,LIVE001,USR_6E26A,lindas prendas,6160,simulado,0,spam
+COM0090,LIVE001,USR_8F37B,exitos en el live,6230,simulado,0,spam
+COM0091,LIVE001,USR_2A48C,tienen envio gratis?,6300,simulado,0,consulta
+COM0092,LIVE001,USR_9B59D,cuanto esta la promocion de 2 por 50?,6370,simulado,0,consulta
+COM0093,LIVE001,USR_3C61E,viene con cinturon el pantalon?,6440,simulado,0,consulta
+COM0094,LIVE001,USR_1D72F,separame la chompa ploma,6510,simulado,1,intencion_compra
+COM0095,LIVE001,USR_5E83A,apuntame con 2 pantalones cargo,6580,simulado,1,intencion_compra
+COM0096,LIVE001,USR_7F94B,yo lo quiero en color verde,6650,simulado,1,intencion_compra
+COM0097,LIVE001,USR_4A15C,separame el enterizo negro,6720,simulado,1,intencion_compra
+COM0098,LIVE001,USR_6B26D,me llevo el conjunto,6790,simulado,1,intencion_compra
+COM0099,LIVE001,USR_8C37E,es algodon pima?,6860,simulado,0,consulta
+COM0100,LIVE001,USR_2D48F,la tela es lino o algodon?,6930,simulado,0,consulta
+COM0101,LIVE002,USR_9E59A,el top viene con copas?,120,simulado,0,consulta
+COM0102,LIVE002,USR_3F61B,donde hago el pago?,195,simulado,1,intencion_compra
+COM0103,LIVE002,USR_1A72C,tienen numero de bcp?,270,simulado,0,consulta
+COM0104,LIVE002,USR_5B83D,separame el vestido negro que mostraste,340,simulado,1,intencion_compra
+COM0105,LIVE002,USR_7C94E,yo quiero ese top pero en blanco,410,simulado,1,intencion_compra
+COM0106,LIVE002,USR_4D15F,separame 1 falda y 1 blusa,480,simulado,1,intencion_compra
+COM0107,LIVE002,USR_6E26A,anotame para delivery manana,550,simulado,1,intencion_compra
+COM0108,LIVE002,USR_8F37B,gracias por responder,620,simulado,0,spam
+COM0109,LIVE002,USR_2A48C,ok gracias,690,simulado,0,spam
+COM0110,LIVE002,USR_9B59D,perfecto,760,simulado,0,spam
+COM0111,LIVE002,USR_3C61E,buen dato,830,simulado,0,spam
+COM0112,LIVE002,USR_1D72F,puedo pagar con tarjeta de credito visa?,900,simulado,0,consulta
+COM0113,LIVE002,USR_5E83A,separamelo en talla 28 por favor,970,simulado,1,intencion_compra
+COM0114,LIVE002,USR_7F94B,yo quiero llevarme los dos tops,1040,simulado,1,intencion_compra
+COM0115,LIVE002,USR_4A15C,hola recien me conecto,1110,simulado,0,spam
+COM0116,LIVE002,USR_6B26D,que modelos mostraste antes?,1180,simulado,0,consulta
+COM0117,LIVE002,USR_8C37E,separame el buzo oversize en beige,1250,simulado,1,intencion_compra
+COM0118,LIVE002,USR_2D48F,pasame el numero para yapear,1320,simulado,1,intencion_compra
+COM0119,LIVE002,USR_9E59A,a cuanto sale si compro media docena?,1390,simulado,0,consulta
+COM0120,LIVE002,USR_3F61B,estan en la galeria guizado?,1460,simulado,0,consulta
+COM0121,LIVE002,USR_1A72C,saludos amiga bendiciones,1530,simulado,0,spam
+COM0122,LIVE002,USR_5B83D,dame el short denim en talla 30,1600,simulado,1,intencion_compra
+COM0123,LIVE002,USR_7C94E,separame la polera con capucha,1670,simulado,1,intencion_compra
+COM0124,LIVE002,USR_4D15F,la tela encoge al lavar?,1740,simulado,0,consulta
+COM0125,LIVE002,USR_6E26A,tienen envio expres por olva?,1810,simulado,0,consulta
+COM0126,LIVE002,USR_8F37B,me quedo con el cardigan lila,1880,simulado,1,intencion_compra
+COM0127,LIVE002,USR_2A48C,separamelo ya te hable al wsp,1950,simulado,1,intencion_compra
+COM0128,LIVE002,USR_9B59D,que hermosa coleccion ❤️,2020,simulado,0,spam
+COM0129,LIVE002,USR_3C61E,venden por fardos?,2090,simulado,0,consulta
+COM0130,LIVE002,USR_1D72F,el blazer tiene forro por dentro?,2160,simulado,0,consulta
+COM0131,LIVE002,USR_5E83A,yo quiero pedir la blusa campesina,2230,simulado,1,intencion_compra
+COM0132,LIVE002,USR_7F94B,separa 1 en M y 1 en L,2300,simulado,1,intencion_compra
+COM0133,LIVE002,USR_4A15C,apuntame el jogger plomo,2370,simulado,1,intencion_compra
+COM0134,LIVE002,USR_6B26D,que precio tiene el conjunto entero?,2440,simulado,0,consulta
+COM0135,LIVE002,USR_8C37E,llega antes del sabado a comas?,2510,simulado,0,consulta
+COM0136,LIVE002,USR_2D48F,buenas tardes recien llego,2580,simulado,0,spam
+COM0137,LIVE002,USR_9E59A,guárdame el crop top celeste,2650,simulado,1,intencion_compra
+COM0138,LIVE002,USR_3F61B,compro la casaca bomber,2720,simulado,1,intencion_compra
+COM0139,LIVE002,USR_1A72C,tienen pago contra entrega en lima?,2790,simulado,0,consulta
+COM0140,LIVE002,USR_5B83D,a como el top si llevo tres?,2860,simulado,0,consulta
+COM0141,LIVE002,USR_7C94E,saludos desde ica,2930,simulado,0,spam
+COM0142,LIVE002,USR_4D15F,me fascina ese color 😍,3000,simulado,0,spam
+COM0143,LIVE002,USR_6E26A,separame el pantalon palazzo negro,3070,simulado,1,intencion_compra
+COM0144,LIVE002,USR_8F37B,yo la compro en talla standard,3140,simulado,1,intencion_compra
+COM0145,LIVE002,USR_2A48C,dame dos blusas una blanca y una negra,3210,simulado,1,intencion_compra
+COM0146,LIVE002,USR_9B59D,tienen garantia las prendas?,3280,simulado,0,consulta
+COM0147,LIVE002,USR_3C61E,la vendedora es super amable,3350,simulado,0,spam
+COM0148,LIVE002,USR_1D72F,cuanto demora el envio a piura?,3420,simulado,0,consulta
+COM0149,LIVE002,USR_5E83A,separame la falda midi de tablas,3490,simulado,1,intencion_compra
+COM0150,LIVE002,USR_7F94B,lo quiero en marron chocolate,3560,simulado,1,intencion_compra
+COM0151,LIVE002,USR_4A15C,hasta que hora estan en vivo?,3630,simulado,0,consulta
+COM0152,LIVE002,USR_6B26D,pueden mostrar la espalda del vestido?,3700,simulado,0,consulta
+COM0153,LIVE002,USR_8C37E,anotame 3 unidades para negocio,3770,simulado,1,intencion_compra
+COM0154,LIVE002,USR_2D48F,me llevo esa chaqueta jean,3840,simulado,1,intencion_compra
+COM0155,LIVE002,USR_9E59A,que musica tan bonita,3910,simulado,0,spam
+COM0156,LIVE002,USR_3F61B,👏👏👏 excelente calidad,3980,simulado,0,spam
+COM0157,LIVE002,USR_1A72C,cuanto queda de stock del crop top?,4050,simulado,0,consulta
+COM0158,LIVE002,USR_5B83D,tienen promocion si compro cinco?,4120,simulado,0,consulta
+COM0159,LIVE002,USR_7C94E,separame el mono largo en verde botella,4190,simulado,1,intencion_compra
+COM0160,LIVE002,USR_4D15F,apuntame el top en mostaza,4260,simulado,1,intencion_compra
+COM0161,LIVE002,USR_6E26A,el algodon es grueso o delgado?,4330,simulado,0,consulta
+COM0162,LIVE002,USR_8F37B,hacen entregas en estaciones del tren?,4400,simulado,0,consulta
+COM0163,LIVE002,USR_2A48C,yo quiero el conjunto beige separamelo,4470,simulado,1,intencion_compra
+COM0164,LIVE002,USR_9B59D,guárdame el chaleco tejido,4540,simulado,1,intencion_compra
+COM0165,LIVE002,USR_3C61E,saludos desde tacna bellas,4610,simulado,0,spam
+COM0166,LIVE002,USR_1D72F,sigan mostrando vestidos de fiesta,4680,simulado,0,consulta
+COM0167,LIVE002,USR_5E83A,tienen talla plus size?,4750,simulado,0,consulta
+COM0168,LIVE002,USR_7F94B,separame el vestido rojo para mi grado,4820,simulado,1,intencion_compra
+COM0169,LIVE002,USR_4A15C,lo quiero comprar ya pasame yape,4890,simulado,1,intencion_compra
+COM0170,LIVE002,USR_6B26D,dame 1 en negro talla S,4960,simulado,1,intencion_compra
+COM0171,LIVE002,USR_8C37E,que bonita la transmision,5030,simulado,0,spam
+COM0172,LIVE002,USR_2D48F,holaaa chicas bellas,5100,simulado,0,spam
+COM0173,LIVE003,USR_9E59A,precio del jean tiro alto?,110,simulado,0,consulta
+COM0174,LIVE003,USR_3F61B,tienen blusas manga larga?,180,simulado,0,consulta
+COM0175,LIVE003,USR_1A72C,separame el body blanco escotado,250,simulado,1,intencion_compra
+COM0176,LIVE003,USR_5B83D,me llevo la maxifalda negra,320,simulado,1,intencion_compra
+COM0177,LIVE003,USR_7C94E,hola chicos de basic 21,390,simulado,0,spam
+COM0178,LIVE003,USR_4D15F,que costo tiene el delivery a chorrillos?,460,simulado,0,consulta
+COM0179,LIVE003,USR_6E26A,aceptan transferencia interbancaria?,530,simulado,0,consulta
+COM0180,LIVE003,USR_8F37B,separame el vestido lencero en palo rosa,600,simulado,1,intencion_compra
+COM0181,LIVE003,USR_2A48C,yo quiero el polo con estampado,670,simulado,1,intencion_compra
+COM0182,LIVE003,USR_9B59D,anotame 2 unidades del polo basico,740,simulado,1,intencion_compra
+COM0183,LIVE003,USR_3C61E,pueden probarselo para ver la caida?,810,simulado,0,consulta
+COM0184,LIVE003,USR_1D72F,venden por mayor a partir de cuantas piezas?,880,simulado,0,consulta
+COM0185,LIVE003,USR_5E83A,me encanta todo ❤️✨,950,simulado,0,spam
+COM0186,LIVE003,USR_7F94B,lindos colores,1020,simulado,0,spam
+COM0187,LIVE003,USR_4A15C,separame el short cargo beige,1090,simulado,1,intencion_compra
+COM0188,LIVE003,USR_6B26D,lo compro ahora mismo por plin,1160,simulado,1,intencion_compra
+COM0189,LIVE003,USR_8C37E,guárdame el blazer blanco en M,1230,simulado,1,intencion_compra
+COM0190,LIVE003,USR_2D48F,la tela destine al lavar?,1300,simulado,0,consulta
+COM0191,LIVE003,USR_9E59A,tienen tienda en mall santa anita?,1370,simulado,0,consulta
+COM0192,LIVE003,USR_3F61B,dame la falda denim en 28,1440,simulado,1,intencion_compra
+COM0193,LIVE003,USR_1A72C,yo quiero el enterizo azul marino,1510,simulado,1,intencion_compra
+COM0194,LIVE003,USR_5B83D,apuntame el top asimetrico,1580,simulado,1,intencion_compra
+COM0195,LIVE003,USR_7C94E,buenas tardes a todos,1650,simulado,0,spam
+COM0196,LIVE003,USR_4D15F,muchos exitos con la marca,1720,simulado,0,spam
+COM0197,LIVE003,USR_6E26A,que promocion tienen hoy en el live?,1790,simulado,0,consulta
+COM0198,LIVE003,USR_8F37B,hacen envios a pucallpa por marvisur?,1860,simulado,0,consulta
+COM0199,LIVE003,USR_2A48C,separame el conjunto en tono camel,1930,simulado,1,intencion_compra
+COM0200,LIVE003,USR_9B59D,me llevo las 3 blusas surtidas,2000,simulado,1,intencion_compra
+COM0201,LIVE003,USR_3C61E,lo quiero en talla L si o si,2070,simulado,1,intencion_compra
+COM0202,LIVE003,USR_1D72F,el pantalon estira o es rigido?,2140,simulado,0,consulta
+COM0203,LIVE003,USR_5E83A,que horario tienen de atencion en tienda?,2210,simulado,0,consulta
+COM0204,LIVE003,USR_7F94B,hola desde huancayo lindo programa,2280,simulado,0,spam
+COM0205,LIVE003,USR_4A15C,hermosa la chompa blanca 😍,2350,simulado,0,spam
+COM0206,LIVE003,USR_6B26D,separame la polera oversize ploma,2420,simulado,1,intencion_compra
+COM0207,LIVE003,USR_8C37E,quiero separar el vestido floreado,2490,simulado,1,intencion_compra
+COM0208,LIVE003,USR_2D48F,dame dos joggers en negro y plomo,2560,simulado,1,intencion_compra
+COM0209,LIVE003,USR_9E59A,tienen catalogo de caballeros?,2630,simulado,0,consulta
+COM0210,LIVE003,USR_3F61B,hasta cuando dura la oferta?,2700,simulado,0,consulta
+COM0211,LIVE003,USR_1A72C,saludos a la hermosa conductora,2770,simulado,0,spam
+COM0212,LIVE003,USR_5B83D,apuntame el top monica en rojo,2840,simulado,1,intencion_compra
+COM0213,LIVE003,USR_7C94E,separame el chaleco acolchado negro,2910,simulado,1,intencion_compra
+COM0214,LIVE003,USR_4D15F,me quedo con el vestido de seda,2980,simulado,1,intencion_compra
+COM0215,LIVE003,USR_6E26A,que composicion de tela tiene?,3050,simulado,0,consulta
+COM0216,LIVE003,USR_8F37B,puedo ir a recoger manana en gamarra?,3120,simulado,0,consulta
+COM0217,LIVE003,USR_2A48C,separamelo ya envie mensaje a wsp,3190,simulado,1,intencion_compra
+COM0218,LIVE003,USR_9B59D,yo lo quiero en color ladrillo,3260,simulado,1,intencion_compra
+COM0219,LIVE003,USR_3C61E,bellas blusas chicas,3330,simulado,0,spam
+COM0220,LIVE003,USR_1D72F,🔥🔥 increibles ofertas,3400,simulado,0,spam
+COM0221,LIVE003,USR_5E83A,cuanto sale el envio a villa el salvador?,3470,simulado,0,consulta
+COM0222,LIVE003,USR_7F94B,tienen guia de tallas en centimetros?,3540,simulado,0,consulta
+COM0223,LIVE003,USR_4A15C,separame la faldita tableada en negro,3610,simulado,1,intencion_compra
+COM0224,LIVE003,USR_6B26D,anotame 1 conjunto en gris perla,3680,simulado,1,intencion_compra
+COM0225,LIVE003,USR_8C37E,dame el vestido camisero en celeste,3750,simulado,1,intencion_compra
+COM0226,LIVE003,USR_2D48F,como se llama la tienda?,3820,simulado,0,consulta
+COM0227,LIVE003,USR_9E59A,hacen pedidos para provincia con factura?,3890,simulado,0,consulta
+COM0228,LIVE003,USR_3F61B,gracias por la explicacion,3960,simulado,0,spam
+COM0229,LIVE003,USR_1A72C,saludos desde juliaca puno,4030,simulado,0,spam
+COM0230,LIVE003,USR_5B83D,guárdame el blazer negro en talla L,4100,simulado,1,intencion_compra
+COM0231,LIVE003,USR_7C94E,lo quiero comprar ahora mismo,4170,simulado,1,intencion_compra
+COM0232,LIVE003,USR_4D15F,me llevo los dos pantalones tiro alto,4240,simulado,1,intencion_compra
+COM0233,LIVE003,USR_6E26A,el envio a cusco cuanto tarda?,4310,simulado,0,consulta
+COM0234,LIVE003,USR_8F37B,venden faldas de jean largas?,4380,simulado,0,consulta
+COM0235,LIVE003,USR_2A48C,separame el body strapless blanco,4450,simulado,1,intencion_compra
+COM0236,LIVE003,USR_9B59D,apuntame el saquito tejido en verde,4520,simulado,1,intencion_compra
+COM0237,LIVE003,USR_3C61E,lindos disenos,4590,simulado,0,spam
+COM0238,LIVE003,USR_1D72F,muchas gracias amiga,4660,simulado,0,spam
+COM0239,LIVE003,USR_5E83A,que tallas tienen en stock del enterizo?,4730,simulado,0,consulta
+COM0240,LIVE003,USR_7F94B,tienen pago con tarjeta mastercard?,4800,simulado,0,consulta
+COM0241,LIVE003,USR_4A15C,yo quiero ese cardigan beige separamelo,4870,simulado,1,intencion_compra
+COM0242,LIVE003,USR_6B26D,separame 2 polos oversize negro y plomo,4940,simulado,1,intencion_compra
+COM0243,LIVE003,USR_8C37E,dame el pantalon palazzo blanco en M,5010,simulado,1,intencion_compra
+COM0244,LIVE003,USR_2D48F,tienen vestidos para fiesta de noche?,5080,simulado,0,consulta
+COM0245,LIVE003,USR_9E59A,puedo pagar la mitad y la mitad al recibir?,5150,simulado,0,consulta
+COM0246,LIVE003,USR_3F61B,bendiciones para su negocio,5220,simulado,0,spam
+COM0247,LIVE003,USR_1A72C,un saludo para mi mama que las ve,5290,simulado,0,spam
+COM0248,LIVE003,USR_5B83D,separame la blusa cuello v en palo rosa,5360,simulado,1,intencion_compra
+COM0249,LIVE003,USR_7C94E,anotame con 1 casaca jean clásica,5430,simulado,1,intencion_compra
+COM0250,LIVE003,USR_4D15F,me quedo con el vestido monica en verde,5500,simulado,1,intencion_compra
